@@ -20,10 +20,7 @@ const reviewRouter = require("./routes/review.js");
 const userRouter = require("./routes/user.js");
 
 // ✅ Use Atlas DB URL from .env
-const dbUrl =
-  process.env.NODE_ENV === "production"
-    ? process.env.ATLASDB_URL
-    : "mongodb://127.0.0.1:27017/wanderlust";
+const dbUrl = "mongodb://127.0.0.1:27017/wanderlust";
 
 // ================= DB CONNECTION =================
 async function main() {
